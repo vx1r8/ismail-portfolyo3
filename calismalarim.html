@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeler | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar" aria-hidden="true">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">calismalarim.html</div>
+      <button type="button" class="tema-btn" id="temaBtn" onclick="temaDegistir()" aria-pressed="false">Açık</button>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+      <nav id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="ozgecmis.html">Öz Geçmiş</a></li>
+          <li><a href="yetenekler.html">Yetenekler</a></li>
+          <li><a href="calismalarim.html" class="aktif">Projeler</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="ana-icerik">
+      <section class="baslik-kutu">
+        <h1>Projelerim</h1>
+        <p>Şimdilik kendi yaptığım 3 çalışma var: WPF launcher arayüzü, Ödev 1 sitesi ve Ödev 2 logo/wireframe çalışması.</p>
+      </section>
+
+      <div class="filtreler" role="group" aria-label="Proje kategori filtreleri">
+        <button type="button" class="filtre-btn aktif" aria-pressed="true" onclick="filtrele('hepsi', this)">Hepsi</button>
+        <button type="button" class="filtre-btn" aria-pressed="false" onclick="filtrele('wpf', this)">WPF</button>
+        <button type="button" class="filtre-btn" aria-pressed="false" onclick="filtrele('web', this)">Web</button>
+        <button type="button" class="filtre-btn" aria-pressed="false" onclick="filtrele('tasarim', this)">Tasarım</button>
+      </div>
+
+      <section class="iki-sutun">
+        <article class="kart proje-kart" data-kategori="wpf">
+          <div class="kart-gorsel">
+            <img src="img/platinum.gif" alt="Platinum Minecraft Launcher WPF arayüzü">
+          </div>
+          <h3>Platinum Launcher Arayüzü (WPF)</h3>
+          <p>
+            Minecraft launcher olarak düşündüğüm ve C# / WPF ile hazırladığım arayüz çalışması.
+            Sadece tasarım ve geçiş animasyonlarını yaptım; önizlemesini GIF olarak ekledim.
+          </p>
+          <div class="kart-alt">
+            <div class="etiketler">
+              <span class="etiket">WPF</span>
+              <span class="etiket">C#</span>
+              <span class="etiket">Animasyon</span>
+            </div>
+            <button type="button" class="btn btn-ikinci btn-kucuk" onclick="detayAc('platinum', this)">İncele</button>
+          </div>
+        </article>
+
+        <article class="kart proje-kart" data-kategori="web">
+          <div class="kart-gorsel">
+            <img src="img/sitetasarim.gif" alt="Kişisel Web Sitesi Ödev 1">
+          </div>
+          <h3>Kişisel Web Sitesi (Ödev 1)</h3>
+          <p>
+            Birinci ödevde hazırladığım 3 sayfalık kişisel web sitesi (Ana Sayfa, Hakkımda, İletişim).
+            Koyu mod ve macOS pencere havasında sade bir tasarımla başladım.
+          </p>
+          <div class="kart-alt">
+            <div class="etiketler">
+              <span class="etiket">HTML</span>
+              <span class="etiket">CSS</span>
+              <span class="etiket">Ödev 1</span>
+            </div>
+            <button type="button" class="btn btn-ikinci btn-kucuk" onclick="detayAc('odev1', this)">İncele</button>
+          </div>
+        </article>
+
+        <article class="kart proje-kart" data-kategori="tasarim">
+          <div class="kart-gorsel">
+            <img src="wireframes/01_anasayfa_wireframe.svg" alt="Ödev 2 ana sayfa wireframe çizimi">
+          </div>
+          <h3>Logo ve Wireframe (Ödev 2)</h3>
+          <p>
+            Ödev 1'deki siteye İHÖ logosu, renk paleti, 4 masaüstü + 1 mobil SVG wireframe ve
+            telefon uyumu ekleyerek geliştirdiğim ikinci ödev.
+          </p>
+          <div class="kart-alt">
+            <div class="etiketler">
+              <span class="etiket">SVG</span>
+              <span class="etiket">Wireframe</span>
+              <span class="etiket">Ödev 2</span>
+            </div>
+            <button type="button" class="btn btn-ikinci btn-kucuk" onclick="detayAc('odev2', this)">İncele</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="ozgecmis.html">Öz Geçmiş</a>
+        <a href="yetenekler.html">Yetenekler</a>
+        <a href="calismalarim.html">Projeler</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="proje_raporu.html">Rapor</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-arka" id="projeModal" role="dialog" aria-modal="true" aria-labelledby="modalBaslik">
+    <div class="modal-kutu">
+      <div class="modal-ust">
+        <h3 id="modalBaslik" style="margin:0;">Proje Detayı</h3>
+        <button type="button" class="kapat-btn" id="modalKapat" onclick="detayKapat()" aria-label="Pencereyi kapat">✕</button>
+      </div>
+      <div class="modal-icerik">
+        <img id="modalGorsel" src="img/platinum.gif" alt="">
+        <div class="modal-meta">
+          <div class="modal-meta-kutu"><small>Kategori</small><strong id="modalKategori">-</strong></div>
+          <div class="modal-meta-kutu"><small>Yıl</small><strong id="modalYil">-</strong></div>
+          <div class="modal-meta-kutu"><small>Teknoloji</small><strong id="modalTeknoloji">-</strong></div>
+        </div>
+        <div class="modal-bolum">
+          <h4>Özet</h4>
+          <p id="modalOzet"></p>
+        </div>
+        <div class="modal-bolum">
+          <h4>Amaç</h4>
+          <p id="modalAmac"></p>
+        </div>
+        <div class="modal-bolum">
+          <h4>Nasıl Yaptım?</h4>
+          <p id="modalCozum"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

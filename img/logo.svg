@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="İsmail Hakkı Özlük Kişisel Logo">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg1)" stroke="url(#g1)" stroke-width="2.2"/>
+  <path d="M23 22 L14 32 L23 42" fill="none" stroke="#38BDF8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 22 L50 32 L41 42" fill="none" stroke="#818CF8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="32" y1="23" x2="32" y2="41" stroke="#F8FAFC" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="32" cy="15.5" r="2.6" fill="#38BDF8"/>
+  <text x="74" y="30" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" letter-spacing="0.2">İsmail Hakkı Özlük</text>
+  <text x="74" y="48" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.8">UI &amp; WEB DEVELOPER</text>
+</svg>

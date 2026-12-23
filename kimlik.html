@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasarım ve Wireframe | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar" aria-hidden="true">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">kimlik.html</div>
+      <button type="button" class="tema-btn" id="temaBtn" onclick="temaDegistir()" aria-pressed="false">Açık</button>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+      <nav id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="ozgecmis.html">Öz Geçmiş</a></li>
+          <li><a href="yetenekler.html">Yetenekler</a></li>
+          <li><a href="calismalarim.html">Projeler</a></li>
+          <li><a href="kimlik.html" class="aktif">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="ana-icerik">
+      <section class="baslik-kutu">
+        <h1>Tasarım ve Wireframe</h1>
+        <p>Sitede kullandığım logolar, renkler, yazı boyutları ve ön çizim taslakları burada.</p>
+      </section>
+
+      <section class="bolum" style="margin-top:0;">
+        <h2>Logo</h2>
+        <div class="uc-sutun">
+          <div class="logo-kutu koyu">
+            <img src="img/logo.svg" alt="Koyu zemin logo" width="280" height="64" style="width:100%; max-width:280px; height:auto; margin:0 auto 8px;">
+            <small>img/logo.svg</small>
+          </div>
+          <div class="logo-kutu acik">
+            <img src="img/logo-light.svg" alt="Açık zemin logo" width="280" height="64" style="width:100%; max-width:280px; height:auto; margin:0 auto 8px;">
+            <small>img/logo-light.svg</small>
+          </div>
+          <div class="logo-kutu koyu">
+            <img src="img/logo-mark.svg" alt="Logo ikonu" width="64" height="64" style="width:64px; height:64px; margin:0 auto 8px;">
+            <small>img/logo-mark.svg</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bolum gorun">
+        <h2>Renk Paleti</h2>
+        <div class="renk-grid">
+          <div class="renk-kutu">
+            <div class="renk-ornek" style="background-color:#0F172A;"></div>
+            <div class="renk-yazi"><strong>Pencere Zemini</strong><br>#0F172A</div>
+          </div>
+          <div class="renk-kutu">
+            <div class="renk-ornek" style="background-color:#162032;"></div>
+            <div class="renk-yazi"><strong>Kartlar</strong><br>#162032</div>
+          </div>
+          <div class="renk-kutu">
+            <div class="renk-ornek" style="background-color:#38BDF8;"></div>
+            <div class="renk-yazi"><strong>Ana Vurgu</strong><br>#38BDF8</div>
+          </div>
+          <div class="renk-kutu">
+            <div class="renk-ornek" style="background-color:#F1F5F9;"></div>
+            <div class="renk-yazi"><strong>Yazı Rengi</strong><br>#F1F5F9</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bolum gorun">
+        <div class="iki-sutun">
+          <div class="kart">
+            <h3>Yazı Tipleri</h3>
+            <h1 style="font-size:26px;">Ana Başlık (H1)</h1>
+            <h2 style="font-size:20px;">Bölüm Başlığı (H2)</h2>
+            <h3>Kart Başlığı (H3)</h3>
+            <p>Normal yazı: sistem sans-serif / Arial, 14.5px.</p>
+          </div>
+          <div class="kart">
+            <h3>Butonlar</h3>
+            <div class="butonlar">
+              <span class="btn btn-ana">Ana Buton</span>
+              <span class="btn btn-ikinci">İkinci Buton</span>
+            </div>
+            <div class="etiketler" style="margin-top:16px;">
+              <span class="etiket">HTML</span>
+              <span class="etiket">CSS</span>
+              <span class="etiket">JS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bolum gorun">
+        <h2>Wireframe Çizimleri</h2>
+        <div class="iki-sutun">
+          <div class="kart">
+            <h3>Ana Sayfa</h3>
+            <img src="wireframes/01_anasayfa_wireframe.svg" alt="Ana sayfa taslağı">
+          </div>
+          <div class="kart">
+            <h3>Hakkımda</h3>
+            <img src="wireframes/02_hakkimda_wireframe.svg" alt="Hakkımda taslağı">
+          </div>
+          <div class="kart">
+            <h3>Çalışmalarım</h3>
+            <img src="wireframes/03_calismalarim_wireframe.svg" alt="Çalışmalarım taslağı">
+          </div>
+          <div class="kart">
+            <h3>İletişim</h3>
+            <img src="wireframes/04_iletisim_wireframe.svg" alt="İletişim taslağı">
+          </div>
+        </div>
+
+        <div class="kart" style="margin-top:16px;">
+          <h3>Telefon Görünümü</h3>
+          <img src="wireframes/05_mobil_responsive_wireframe.svg" alt="Telefon görünümü taslağı" style="max-width:420px; margin:0 auto;">
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="ozgecmis.html">Öz Geçmiş</a>
+        <a href="yetenekler.html">Yetenekler</a>
+        <a href="calismalarim.html">Projeler</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="proje_raporu.html">Rapor</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

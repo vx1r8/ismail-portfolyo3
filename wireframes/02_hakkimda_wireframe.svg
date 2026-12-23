@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" font-family="ui-monospace, Menlo, monospace">
+  <rect width="800" height="540" fill="#0B1120"/>
+  <rect x="20" y="20" width="760" height="500" rx="14" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+  <rect x="20" y="20" width="760" height="32" rx="14" fill="#1E293B"/>
+  <rect x="20" y="38" width="760" height="14" fill="#1E293B"/>
+  <text x="400" y="40" text-anchor="middle" fill="#94A3B8" font-size="11">WIREFRAME · HAKKIMDA (hakkimda.html) · DESKTOP 1200px</text>
+
+  <!-- Navbar -->
+  <rect x="44" y="68" width="712" height="44" rx="8" fill="none" stroke="#475569" stroke-dasharray="5,4"/>
+  <text x="400" y="94" text-anchor="middle" fill="#94A3B8" font-size="10">ÜST MENÜ (AKTİF: HAKKIMDA)</text>
+
+  <!-- Page Banner -->
+  <rect x="44" y="128" width="712" height="76" rx="10" fill="#1E293B" fill-opacity="0.5" stroke="#475569"/>
+  <rect x="64" y="146" width="180" height="18" rx="4" fill="#334155"/>
+  <rect x="64" y="172" width="420" height="14" rx="3" fill="#1E293B" stroke="#475569"/>
+
+  <!-- Two columns: Bio + Skills -->
+  <rect x="44" y="222" width="346" height="140" rx="10" fill="#1E293B" stroke="#475569"/>
+  <text x="217" y="250" text-anchor="middle" fill="#CBD5E1" font-size="11">BEN KİMİM? &amp; EĞİTİM</text>
+  <rect x="64" y="266" width="306" height="12" rx="3" fill="#334155"/>
+  <rect x="64" y="286" width="280" height="12" rx="3" fill="#334155"/>
+  <rect x="64" y="306" width="240" height="12" rx="3" fill="#334155"/>
+  <rect x="64" y="330" width="84" height="16" rx="8" fill="#38BDF8" fill-opacity="0.25" stroke="#38BDF8"/>
+  <rect x="156" y="330" width="84" height="16" rx="8" fill="#38BDF8" fill-opacity="0.25" stroke="#38BDF8"/>
+
+  <rect x="410" y="222" width="346" height="140" rx="10" fill="#1E293B" stroke="#475569"/>
+  <text x="583" y="250" text-anchor="middle" fill="#CBD5E1" font-size="11">TEKNİK YETKİNLİKLER (BARS)</text>
+  <rect x="430" y="268" width="306" height="10" rx="5" fill="#0F172A"/>
+  <rect x="430" y="268" width="265" height="10" rx="5" fill="#38BDF8" fill-opacity="0.6"/>
+  <rect x="430" y="294" width="306" height="10" rx="5" fill="#0F172A"/>
+  <rect x="430" y="294" width="240" height="10" rx="5" fill="#38BDF8" fill-opacity="0.6"/>
+  <rect x="430" y="320" width="306" height="10" rx="5" fill="#0F172A"/>
+  <rect x="430" y="320" width="215" height="10" rx="5" fill="#818CF8" fill-opacity="0.65"/>
+
+  <!-- Interests 3 cards -->
+  <text x="44" y="388" fill="#CBD5E1" font-size="11">GÜNLÜK RUTİN &amp; İLGİ ALANLARI (3 SÜTUN)</text>
+  <rect x="44" y="400" width="224" height="68" rx="8" fill="#1E293B" stroke="#475569"/>
+  <rect x="288" y="400" width="224" height="68" rx="8" fill="#1E293B" stroke="#475569"/>
+  <rect x="532" y="400" width="224" height="68" rx="8" fill="#1E293B" stroke="#475569"/>
+  <text x="156" y="438" text-anchor="middle" fill="#94A3B8" font-size="10">KODLAMA</text>
+  <text x="400" y="438" text-anchor="middle" fill="#94A3B8" font-size="10">SPOR &amp; DİSİPLİN</text>
+  <text x="644" y="438" text-anchor="middle" fill="#94A3B8" font-size="10">OYUN &amp; UI</text>
+
+  <rect x="44" y="484" width="712" height="26" rx="6" fill="#1E293B" stroke="#475569"/>
+  <text x="400" y="501" text-anchor="middle" fill="#94A3B8" font-size="10">FOOTER</text>
+</svg>

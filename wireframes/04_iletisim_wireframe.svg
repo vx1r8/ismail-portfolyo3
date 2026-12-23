@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" font-family="ui-monospace, Menlo, monospace">
+  <rect width="800" height="540" fill="#0B1120"/>
+  <rect x="20" y="20" width="760" height="500" rx="14" fill="#0F172A" stroke="#475569" stroke-width="2"/>
+  <rect x="20" y="20" width="760" height="32" rx="14" fill="#1E293B"/>
+  <rect x="20" y="38" width="760" height="14" fill="#1E293B"/>
+  <text x="400" y="40" text-anchor="middle" fill="#94A3B8" font-size="11">WIREFRAME · İLETİŞİM (iletisim.html) · DESKTOP 1200px</text>
+
+  <rect x="44" y="68" width="712" height="44" rx="8" fill="none" stroke="#475569" stroke-dasharray="5,4"/>
+  <text x="400" y="94" text-anchor="middle" fill="#94A3B8" font-size="10">ÜST MENÜ (AKTİF: İLETİŞİM)</text>
+
+  <rect x="44" y="128" width="712" height="64" rx="10" fill="#1E293B" fill-opacity="0.5" stroke="#475569"/>
+  <text x="400" y="164" text-anchor="middle" fill="#CBD5E1" font-size="11">İLETİŞİM BAŞLIK BANDI</text>
+
+  <!-- Left: Info Card -->
+  <rect x="44" y="210" width="300" height="256" rx="10" fill="#1E293B" stroke="#475569"/>
+  <text x="194" y="240" text-anchor="middle" fill="#CBD5E1" font-size="11">İLETİŞİM BİLGİLERİ</text>
+  <rect x="64" y="262" width="260" height="36" rx="6" fill="#0F172A" stroke="#334155"/>
+  <rect x="64" y="310" width="260" height="36" rx="6" fill="#0F172A" stroke="#334155"/>
+  <rect x="64" y="358" width="260" height="36" rx="6" fill="#0F172A" stroke="#334155"/>
+  <rect x="64" y="406" width="260" height="36" rx="6" fill="#0F172A" stroke="#334155"/>
+
+  <!-- Right: Form -->
+  <rect x="364" y="210" width="392" height="256" rx="10" fill="#1E293B" stroke="#475569"/>
+  <text x="560" y="240" text-anchor="middle" fill="#CBD5E1" font-size="11">MESAJ FORMU (JS DOĞRULAMA)</text>
+  <rect x="386" y="256" width="348" height="28" rx="6" fill="#0F172A" stroke="#475569"/>
+  <rect x="386" y="294" width="348" height="28" rx="6" fill="#0F172A" stroke="#475569"/>
+  <rect x="386" y="332" width="348" height="28" rx="6" fill="#0F172A" stroke="#475569"/>
+  <rect x="386" y="370" width="348" height="48" rx="6" fill="#0F172A" stroke="#475569"/>
+  <rect x="386" y="428" width="136" height="26" rx="6" fill="#38BDF8" fill-opacity="0.3" stroke="#38BDF8"/>
+  <text x="454" y="445" text-anchor="middle" fill="#F8FAFC" font-size="10">GÖNDER</text>
+
+  <rect x="44" y="484" width="712" height="26" rx="6" fill="#1E293B" stroke="#475569"/>
+  <text x="400" y="501" text-anchor="middle" fill="#94A3B8" font-size="10">FOOTER</text>
+</svg>

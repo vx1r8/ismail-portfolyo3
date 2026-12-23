@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öz Geçmiş | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar" aria-hidden="true">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">ozgecmis.html</div>
+      <button type="button" class="tema-btn" id="temaBtn" onclick="temaDegistir()" aria-pressed="false">Açık</button>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+      <nav id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="ozgecmis.html" class="aktif">Öz Geçmiş</a></li>
+          <li><a href="yetenekler.html">Yetenekler</a></li>
+          <li><a href="calismalarim.html">Projeler</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="ana-icerik">
+      <section class="baslik-kutu">
+        <h1>Öz Geçmiş</h1>
+        <p>Eğitim bilgilerim, şu ana kadar yaptığım çalışmalar ve hedefim kısaca aşağıda.</p>
+        <div class="butonlar">
+          <button type="button" class="btn btn-ana" onclick="window.print()">Yazdır / PDF Kaydet</button>
+          <a href="yetenekler.html" class="btn btn-ikinci">Yetenekler</a>
+        </div>
+      </section>
+
+      <div class="iki-sutun">
+        <section>
+          <h2>Eğitim</h2>
+          <div class="zaman-cizelgesi">
+            <article class="zaman-oge">
+              <span class="zaman-tarih">2026 - Devam ediyor</span>
+              <h3>Ön Yüz Yazılım Geliştirme (1. Sınıf)</h3>
+              <div class="zaman-kurum">SUBÜ Karasu MYO</div>
+              <p>HTML, CSS, JavaScript, Java, C# ve Arayüz Tasarımı görüyorum. Hedefim DGS ile yazılım mühendisliğine geçmek.</p>
+            </article>
+
+            <article class="zaman-oge">
+              <span class="zaman-tarih">2026</span>
+              <h3>Arayüz Tasarımı Dersi</h3>
+              <div class="zaman-kurum">Ödev 1 → Ödev 2 → Dönem İçi Proje</div>
+              <p>İlk ödevdeki 3 sayfalık siteyi önce logo ve wireframe ekleyip genişlettim, sonra da bu portfolyoya çevirdim.</p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2>Çalışmalar</h2>
+          <div class="zaman-cizelgesi">
+            <article class="zaman-oge">
+              <span class="zaman-tarih">2026</span>
+              <h3>Kişisel Dijital Portfolyo</h3>
+              <div class="zaman-kurum">HTML, CSS, JavaScript</div>
+              <p>Öz geçmiş, yetenekler, 3 proje kartı, detay penceresi, tema geçişi ve rapor eklendi.</p>
+            </article>
+
+            <article class="zaman-oge">
+              <span class="zaman-tarih">2026</span>
+              <h3>Platinum Launcher Arayüzü</h3>
+              <div class="zaman-kurum">C# / WPF</div>
+              <p>Minecraft launcher fikri için hazırladığım karanlık temalı ve animasyonlu arayüz denemesi.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <section class="bolum gorun">
+        <h2>Bilgiler</h2>
+        <div class="iki-sutun">
+          <div class="kart">
+            <div class="bilgi-satir"><div><strong>Ad Soyad</strong><p>İsmail Hakkı Özlük</p></div></div>
+            <div class="bilgi-satir"><div><strong>Öğrenci No</strong><p>26370601031</p></div></div>
+            <div class="bilgi-satir"><div><strong>Şehir</strong><p>Sultanbeyli, İstanbul (Okul: Karasu, Sakarya)</p></div></div>
+          </div>
+          <div class="kart">
+            <div class="bilgi-satir"><div><strong>E-posta</strong><p><a href="mailto:26370601031@subu.edu.tr">26370601031@subu.edu.tr</a></p></div></div>
+            <div class="bilgi-satir"><div><strong>GitHub</strong><p><a href="https://github.com/vx1r8" target="_blank" rel="noopener">github.com/vx1r8</a></p></div></div>
+            <div class="bilgi-satir"><div><strong>Hedef</strong><p>DGS ile Yazılım Mühendisliği</p></div></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="ozgecmis.html">Öz Geçmiş</a>
+        <a href="yetenekler.html">Yetenekler</a>
+        <a href="calismalarim.html">Projeler</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="proje_raporu.html">Rapor</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

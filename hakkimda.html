@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımda | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar" aria-hidden="true">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">hakkimda.html</div>
+      <button type="button" class="tema-btn" id="temaBtn" onclick="temaDegistir()" aria-pressed="false">Açık</button>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+      <nav id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html" class="aktif">Hakkımda</a></li>
+          <li><a href="ozgecmis.html">Öz Geçmiş</a></li>
+          <li><a href="yetenekler.html">Yetenekler</a></li>
+          <li><a href="calismalarim.html">Projeler</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="ana-icerik">
+      <section class="baslik-kutu">
+        <h1>Hakkımda</h1>
+        <p>
+          Selam, ben İsmail. 18 yaşındayım, İstanbul'da yaşıyorum ama okul için Sakarya Karasu'dayım.
+          SUBÜ Karasu MYO Ön Yüz Yazılım Geliştirme 1. sınıf öğrencisiyim.
+        </p>
+      </section>
+
+      <div class="iki-sutun">
+        <section class="kart">
+          <h3>Kısaca Ben</h3>
+          <p style="margin-bottom:10px;">
+            Bölümde HTML, CSS, Java, C# ve arayüz tasarımı öğreniyorum.
+            İleride DGS ile yazılım mühendisliğine geçmeyi hedefliyorum.
+          </p>
+          <p>
+            Sade, koyu temalı ve macOS pencere havasındaki arayüzler hoşuma gittiği için
+            ilk ödevden son ödeve kadar hep bu tarzı koruyarak geliştirdim.
+          </p>
+          <div class="etiketler">
+            <span class="etiket">Karasu MYO</span>
+            <span class="etiket">Ön Yüz Yazılım</span>
+            <span class="etiket">Hedef: DGS</span>
+          </div>
+        </section>
+
+        <section class="kart">
+          <h3>Nelerle Uğraşıyorum?</h3>
+          <div class="bilgi-satir">
+            <div>
+              <strong>HTML ve CSS</strong>
+              <p>Sayfa düzeni, Flexbox, Grid ve telefon uyumu</p>
+            </div>
+          </div>
+          <div class="bilgi-satir">
+            <div>
+              <strong>Arayüz ve Wireframe</strong>
+              <p>Ekran taslakları, renk seçimi ve logo</p>
+            </div>
+          </div>
+          <div class="bilgi-satir">
+            <div>
+              <strong>WPF / C#</strong>
+              <p>Masaüstü arayüz ve animasyon denemeleri</p>
+            </div>
+          </div>
+          <div class="bilgi-satir">
+            <div>
+              <strong>JavaScript (Temel)</strong>
+              <p>Mobil menü, tema geçişi, filtreleme ve form kontrolü</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="bolum gorun">
+        <h2>Günlük Rutinim</h2>
+        <div class="uc-sutun">
+          <div class="kart">
+            <h3>Kod Çalışmak</h3>
+            <p>Her gün biraz da olsa HTML, CSS veya masaüstü arayüz üzerine pratik yapıyorum.</p>
+          </div>
+          <div class="kart">
+            <h3>Spor ve Futbol</h3>
+            <p>Antrenmanı ve futbolu aksatmamaya dikkat ediyorum.</p>
+          </div>
+          <div class="kart">
+            <h3>Oyun</h3>
+            <p>Vakit kaldıkça oyun oynuyorum, menü tasarımlarından da fikir alıyorum.</p>
+          </div>
+        </div>
+      </section>
+
+      <aside class="gorun">
+        Logolar, renk kodları ve ön tasarım çizimleri <a href="kimlik.html">Tasarım</a> sayfasında duruyor.
+      </aside>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="ozgecmis.html">Öz Geçmiş</a>
+        <a href="yetenekler.html">Yetenekler</a>
+        <a href="calismalarim.html">Projeler</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="proje_raporu.html">Rapor</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

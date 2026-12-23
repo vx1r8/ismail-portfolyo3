@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proje Raporu | İsmail Hakkı Özlük</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo-mark.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">İçeriğe atla</a>
+
+  <div class="pencere">
+    <div class="pencere-ust">
+      <div class="noktalar" aria-hidden="true">
+        <span class="nokta kirmizi"></span>
+        <span class="nokta sari"></span>
+        <span class="nokta yesil"></span>
+      </div>
+      <div class="pencere-baslik">proje_raporu.html</div>
+      <button type="button" class="tema-btn" id="temaBtn" onclick="temaDegistir()" aria-pressed="false">Açık</button>
+    </div>
+
+    <header>
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-mark.svg" alt="İHÖ Logo">
+        <span>İsmail Hakkı Özlük</span>
+      </a>
+      <button class="menu-btn" type="button" onclick="menuAc()" aria-label="Menüyü aç" aria-expanded="false" aria-controls="anaMenu">☰</button>
+      <nav id="anaMenu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="ozgecmis.html">Öz Geçmiş</a></li>
+          <li><a href="yetenekler.html">Yetenekler</a></li>
+          <li><a href="calismalarim.html">Projeler</a></li>
+          <li><a href="kimlik.html">Tasarım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="ana-icerik">
+      <section class="baslik-kutu">
+        <h1>Dönem İçi Proje Raporu</h1>
+        <p>İsmail Hakkı Özlük - 26370601031 | SUBÜ Karasu MYO Ön Yüz Yazılım Geliştirme</p>
+        <div class="butonlar">
+          <button type="button" class="btn btn-ana" onclick="window.print()">Yazdır / PDF Kaydet</button>
+          <a href="Proje_Raporu.md" class="btn btn-ikinci">Proje_Raporu.md</a>
+        </div>
+      </section>
+
+      <article class="rapor-kart">
+        <h2>Neler Değişti?</h2>
+        <p>
+          Önceki ödevlerde kullandığım macOS pencere görünümlü koyu temayı, İHÖ logosunu ve wireframe çizimlerini korudum.
+          Eksik kalan <strong>Öz Geçmiş</strong> ve <strong>Yetenekler</strong> sayfalarını ekledim; Projeler sayfasını
+          3 çalışma ve tıklanınca açılan detay penceresiyle tamamladım. Ayrıca açık/koyu tema geçişi,
+          yetenek çubuğu animasyonları ve temel erişilebilirlik ayarları (içeriğe atla bağlantısı, klavye odağı,
+          ESC ile pencere kapatma, <code>prefers-reduced-motion</code>) eklendi.
+        </p>
+      </article>
+
+      <article class="rapor-kart">
+        <h2>Kullanılan Yapay Zekâ Araçları</h2>
+        <p style="margin-bottom:8px;">Projeyi geliştirirken <strong>Google Gemini</strong>'den aşağıdaki aşamalarda yardım aldım:</p>
+        <ul class="rapor-liste">
+          <li>Ödev 2 dosyalarının kontrol edilip eksik proje gereksinimlerinin belirlenmesi</li>
+          <li>Mevcut CSS tasarımına uygun yeni sayfaların (öz geçmiş, yetenekler, rapor) kodlanması</li>
+          <li>JavaScript tarafında tema geçişi, proje detay penceresi, e-posta kopyalama ve form kontrolü</li>
+          <li>Bu kısa proje raporunun düzenlenmesi</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer>
+      <div>İsmail Hakkı Özlük - 26370601031 (2026)</div>
+      <div class="linkler">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="ozgecmis.html">Öz Geçmiş</a>
+        <a href="yetenekler.html">Yetenekler</a>
+        <a href="calismalarim.html">Projeler</a>
+        <a href="kimlik.html">Tasarım</a>
+        <a href="proje_raporu.html">Rapor</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
